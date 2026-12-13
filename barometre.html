@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Le baromètre · Baromètre</title>
+    <meta name="description" content="8 questions anonymes sur ton bien-être et ton sentiment de solitude ces deux dernières semaines." />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <!-- @include header -->
+
+    <main id="contenu">
+      <section class="section">
+        <div class="container">
+          <div class="baro" id="baro-intro">
+            <p class="label label--rouge">Le baromètre</p>
+            <h1>Faire le point, en 8 questions.</h1>
+            <p class="lead">
+              Cinq questions sur ton bien-être, puis trois sur ton sentiment de solitude, toutes sur les deux dernières
+              semaines. À la fin, tu obtiens un repère pour chaque partie et des contacts adaptés.
+            </p>
+
+            <ul class="promises" style="margin-bottom: 2.5rem">
+              <li><strong>Rien n'est enregistré</strong>Le calcul se fait dans ton navigateur. Aucune réponse n'est envoyée.</li>
+              <li><strong>Des questionnaires publiés</strong>Les questions sont reprises telles quelles, avec leur vouvoiement d'origine.</li>
+              <li><strong>Pas un diagnostic</strong>Seul·e un·e professionnel·le peut poser un diagnostic.</li>
+            </ul>
+
+            <div class="notice notice--rouge">
+              <p>
+                <strong>Si tu penses au suicide ou si tu te sens en danger maintenant</strong>, n'attends pas la fin du
+                questionnaire&nbsp;: appelle le <a href="tel:080032123">0800 32 123</a> (24 h/24, gratuit) ou le
+                <a href="tel:112">112</a>.
+              </p>
+            </div>
+
+            <div class="btn-row">
+              <button type="button" class="btn btn--rouge" id="baro-start">Commencer</button>
+            </div>
+
+            <p class="source" style="margin-top: 2.5rem">
+              Questionnaires&nbsp;: Indice de bien-être de l'OMS (WHO-5) 
+              <a data-source="who5-fr-1999">WHO Collaborating Centre in Mental Health, 1999</a> ;
+              <a data-source="oms-who5-2024">OMS, 2024</a>. Échelle de solitude à trois énoncés 
+              <a data-source="hughes-2004">Hughes et al., 2004</a>, version française&nbsp;:
+              <a data-source="isq-questionnaire-2025">ISQ, 2025</a>.
+            </p>
+          </div>
+
+          <div class="baro" id="baro" aria-live="polite" hidden></div>
+
+          <noscript>
+            <p class="notice">Le baromètre a besoin de JavaScript pour calculer ton résultat dans ton navigateur.</p>
+          </noscript>
+        </div>
+      </section>
+    </main>
+
+    <!-- @include footer -->
+    <script type="module" src="/src/js/pages/barometre.js"></script>
+  </body>
+</html>

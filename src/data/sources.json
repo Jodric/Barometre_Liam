@@ -1,0 +1,156 @@
+{
+  "_info": "Liste unique des sources du site. Tout chiffre, critère, contact ou explication doit pointer vers un id de cette liste (vérifié par scripts/check-sources.js).",
+  "categories": {
+    "questionnaire": "Questionnaires du baromètre",
+    "donnees": "Données et enquêtes",
+    "scientifique": "Littérature scientifique",
+    "projet": "Documents du projet ARCHIVE // LIAM"
+  },
+  "sources": [
+    {
+      "id": "oms-who5-2024",
+      "categorie": "questionnaire",
+      "court": "OMS, 2024",
+      "apa": "World Health Organization. (2024). The World Health Organization-Five Well-Being Index (WHO-5). World Health Organization. Licence : CC BY-NC-SA 3.0 IGO.",
+      "url": "https://cdn.who.int/media/docs/default-source/mental-health/who-5_english-original4da539d6ed4b49389e3afe47cda2326a.pdf",
+      "note": "Édition officielle 2024 : consigne, cotation (score brut 0-25, × 4 pour un score sur 100) et seuil (score inférieur à 50, ou score brut inférieur à 13), p. 1-2."
+    },
+    {
+      "id": "who5-fr-1999",
+      "categorie": "questionnaire",
+      "court": "WHO Collaborating Centre in Mental Health, 1999",
+      "apa": "WHO Collaborating Centre in Mental Health. (1999). Indice (en cinq points) de bien-être de l'OMS. Psychiatric Centre North Zealand, Danemark.",
+      "url": "https://www.psykiatri-regionh.dk/who-5/Documents/WHO5_French.pdf",
+      "note": "Version française officielle de la consigne, des 5 affirmations et des 6 réponses, telle que reproduite par l'INSPQ (Questionnaire 12)."
+    },
+    {
+      "id": "inspq-who5",
+      "categorie": "questionnaire",
+      "court": "INSPQ, 2019",
+      "apa": "Canuel, M., Gosselin, P., Duhoux, A., Brunet, A., & Lesage, A. (2019). Boîte à outils pour la surveillance post-sinistre des impacts sur la santé mentale : Fiche 14, World Health Organization Well-Being Index (WHO-5) et Questionnaire 12. Institut national de santé publique du Québec.",
+      "url": "https://www.inspq.qc.ca/node/16243",
+      "note": "Interprétation : « Des études en population générale ont estimé que le score moyen est d'environ 70 » ; conditions d'utilisation : « Domaine public. Il faut mentionner la source »."
+    },
+    {
+      "id": "isq-questionnaire-2025",
+      "categorie": "questionnaire",
+      "court": "ISQ, 2025",
+      "apa": "Institut de la statistique du Québec. (2025). Enquête québécoise Coup d'œil sur la santé 2025 : questionnaire français.",
+      "url": "https://statistique.quebec.ca/fr/fichier/enquete-quebecoise-coup-oeil-sante-2025-questionnaire.pdf",
+      "note": "Section SOL : libellé français de l'échelle de solitude à trois énoncés (« Adaptés de Hughes et al. (2004), Three-item Loneliness Scale ») et réponses Presque jamais (1), Parfois (2), Souvent (3)."
+    },
+    {
+      "id": "isq-solitude-2026",
+      "categorie": "questionnaire",
+      "court": "Camirand, ISQ, 2026",
+      "apa": "Camirand, H. (2026). Bien-être et solitude dans la population québécoise en 2025. Institut de la statistique du Québec.",
+      "url": "https://statistique.quebec.ca/fr/produit/publication/bien-etre-solitude-2025",
+      "note": "Cotation : « Chacun des trois énoncés se voit accorder un score de 1 à 3 […] le score total […] varie donc de 3 à 9 » ; « Plus la moyenne est élevée, plus le degré de solitude est élevé »."
+    },
+    {
+      "id": "hughes-2004",
+      "categorie": "questionnaire",
+      "court": "Hughes et al., 2004",
+      "apa": "Hughes, M. E., Waite, L. J., Hawkley, L. C., & Cacioppo, J. T. (2004). A short scale for measuring loneliness in large surveys: Results from two population-based studies. Research on Aging, 26(6), 655–672.",
+      "url": "https://doi.org/10.1177/0164027504268574",
+      "note": "Article d'origine de l'échelle de solitude à trois énoncés (Three-Item Loneliness Scale)."
+    },
+    {
+      "id": "topp-2015",
+      "categorie": "questionnaire",
+      "court": "Topp et al., 2015",
+      "apa": "Topp, C. W., Østergaard, S. D., Søndergaard, S., & Bech, P. (2015). The WHO-5 Well-Being Index: A systematic review of the literature. Psychotherapy and Psychosomatics, 84(3), 167–176.",
+      "url": "https://doi.org/10.1159/000376585",
+      "note": "Revue de littérature citée par l'OMS (2024) pour le seuil de 50."
+    },
+    {
+      "id": "heaj-enquete-2025",
+      "categorie": "donnees",
+      "court": "HEAJ, enquête bien-être 2024-2025",
+      "apa": "Appui à la Vie étudiante, Haute École Albert Jacquard. (s.d.). Enquête sur le bien-être étudiant 2024-2025 : rapport [Document interne].",
+      "url": null,
+      "note": "Enquête en ligne menée du 7 juillet au 14 septembre 2025 ; 287 répondant·es sur 2 868 étudiant·es (environ 10 %)."
+    },
+    {
+      "id": "sciensano-2025",
+      "categorie": "donnees",
+      "court": "Sciensano, 2025",
+      "apa": "Gisle, L., Duveau, C., & Hermans, L. (2025). Enquête de santé 2023-2024 : santé mentale (Rapport n° D/2025.14.440/103). Sciensano.",
+      "url": "https://www.sciensano.be/sites/default/files/1-report_mental_health_fr_26-10-25_final.pdf",
+      "note": "Population de 15 ans et plus en Belgique ; 4 926 personnes ont répondu au questionnaire écrit (p. 10). L'enquête « n'a pas vocation […] de prétendre poser le diagnostic de troubles mentaux » (p. 9)."
+    },
+    {
+      "id": "cacioppo-hawkley-2009",
+      "categorie": "scientifique",
+      "court": "Cacioppo & Hawkley, 2009",
+      "apa": "Cacioppo, J. T., & Hawkley, L. C. (2009). Perceived social isolation and cognition. Trends in Cognitive Sciences, 13(10), 447–454.",
+      "url": "https://doi.org/10.1016/j.tics.2009.06.005"
+    },
+    {
+      "id": "cacioppo-2018",
+      "categorie": "scientifique",
+      "court": "Cacioppo & Cacioppo, 2018",
+      "apa": "Cacioppo, J. T., & Cacioppo, S. (2018). The growing problem of loneliness. The Lancet, 391(10119), 426.",
+      "url": "https://doi.org/10.1016/S0140-6736(18)30142-9"
+    },
+    {
+      "id": "mcewen-2007",
+      "categorie": "scientifique",
+      "court": "McEwen, 2007",
+      "apa": "McEwen, B. S. (2007). Physiology and neurobiology of stress and adaptation: Central role of the brain. Physiological Reviews, 87(3), 873–904.",
+      "url": "https://doi.org/10.1152/physrev.00041.2006"
+    },
+    {
+      "id": "mowrer-1947",
+      "categorie": "scientifique",
+      "court": "Mowrer, 1947",
+      "apa": "Mowrer, O. H. (1947). On the dual nature of learning: A re-interpretation of \"conditioning\" and \"problem-solving\". Harvard Educational Review, 17, 102–148.",
+      "url": null
+    },
+    {
+      "id": "hayes-1996",
+      "categorie": "scientifique",
+      "court": "Hayes et al., 1996",
+      "apa": "Hayes, S. C., Wilson, K. G., Gifford, E. V., Follette, V. M., & Strosahl, K. (1996). Experiential avoidance and behavioral disorders: A functional dimensional approach to diagnosis and treatment. Journal of Consulting and Clinical Psychology, 64(6), 1152–1168.",
+      "url": "https://doi.org/10.1037/0022-006X.64.6.1152"
+    },
+    {
+      "id": "martell-2010",
+      "categorie": "scientifique",
+      "court": "Martell et al., 2010",
+      "apa": "Martell, C. R., Dimidjian, S., & Herman-Dunn, R. (2010). Behavioral activation for depression: A clinician's guide. Guilford Press.",
+      "url": null
+    },
+    {
+      "id": "cohen-wills-1985",
+      "categorie": "scientifique",
+      "court": "Cohen & Wills, 1985",
+      "apa": "Cohen, S., & Wills, T. A. (1985). Stress, social support, and the buffering hypothesis. Psychological Bulletin, 98(2), 310–357.",
+      "url": "https://doi.org/10.1037/0033-2909.98.2.310"
+    },
+    {
+      "id": "livret-esi",
+      "categorie": "projet",
+      "court": "Livret ESI, ARCHIVE // LIAM",
+      "apa": "ARCHIVE // LIAM. (s.d.). Le guide de Liam : guide sur le service inclusif (HEAJ) et la cellule d'écoute (Pôle académique de Namur) [Livret]. Travail de fin d'études, Master en Architecture transmédia, Haute École Albert Jacquard.",
+      "url": null,
+      "note": "Contacts HEAJ et namurois (p. 11-21, 30), conseils pour aider un·e ami·e (p. 25), micro-pas (p. 26-27)."
+    },
+    {
+      "id": "repertoire-contacts",
+      "categorie": "projet",
+      "court": "Répertoire des aides, ARCHIVE // LIAM",
+      "apa": "ARCHIVE // LIAM. (s.d.). Répertoire regroupant l'ensemble des dispositifs d'aide psychologique en Belgique [Document de travail].",
+      "url": null,
+      "note": "Lignes d'écoute et d'urgence, portails nationaux et wallons."
+    },
+    {
+      "id": "explication-scientifique",
+      "categorie": "projet",
+      "court": "Fondements scientifiques, ARCHIVE // LIAM",
+      "apa": "ARCHIVE // LIAM. (s.d.). Fondements scientifiques et psychologiques du dispositif [Document de travail].",
+      "url": null,
+      "note": "Synthèse des mécanismes de l'isolement étudiant et de leurs références (sections 1 à 6)."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Fins de ligne identiques sur Windows, macOS et le serveur
+* text=auto eol=lf
+*.ttf binary
+*.png binary
+*.jpg binary

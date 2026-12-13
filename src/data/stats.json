@@ -1,0 +1,141 @@
+{
+  "_info": "Chiffres affichés sur le site. Chaque chiffre reprend la formulation du rapport source (prefixe « plus de », « près de »…) et indique sa page. Ne jamais arrondir ni reformuler un chiffre sans revenir au rapport.",
+  "groupes": {
+    "heaj": {
+      "titre": "À la HEAJ",
+      "sousTitre": "Enquête sur le bien-être étudiant 2024-2025",
+      "methode": "Questionnaire en ligne rempli du 7 juillet au 14 septembre 2025 par 287 étudiant·es sur 2 868 (environ 10 %). Les auteur·es jugent l'échantillon représentatif, tout en appelant à la prudence pour les formations comptant peu de répondant·es.",
+      "methodeSource": { "sourceId": "heaj-enquete-2025", "page": "1-2" }
+    },
+    "belgique": {
+      "titre": "En Belgique",
+      "sousTitre": "Enquête de santé 2023-2024 (Sciensano)",
+      "methode": "Enquête nationale menée auprès de la population de 15 ans et plus ; 4 926 personnes ont répondu au questionnaire écrit. Les troubles anxieux et dépressifs y sont estimés à l'aide de questionnaires : l'enquête ne pose pas de diagnostic.",
+      "methodeSource": { "sourceId": "sciensano-2025", "page": "9-10" }
+    }
+  },
+  "stats": [
+    {
+      "id": "heaj-stress",
+      "groupe": "heaj",
+      "prefixe": "Plus de",
+      "valeur": "59 %",
+      "pourcentage": 59,
+      "libelle": "des répondant·es sont soumis·es au stress lié aux cours, travaux et examens.",
+      "sourceId": "heaj-enquete-2025",
+      "page": "3"
+    },
+    {
+      "id": "heaj-concentration",
+      "groupe": "heaj",
+      "valeur": "51 %",
+      "pourcentage": 51,
+      "libelle": "ont des difficultés à se concentrer, et 41 % à trouver le sommeil.",
+      "sourceId": "heaj-enquete-2025",
+      "page": "3"
+    },
+    {
+      "id": "heaj-sport-loisirs",
+      "groupe": "heaj",
+      "valeur": "41 %",
+      "pourcentage": 41,
+      "libelle": "rencontrent des difficultés pour pratiquer du sport, et 34 % pour avoir des loisirs.",
+      "sourceId": "heaj-enquete-2025",
+      "page": "3"
+    },
+    {
+      "id": "heaj-autonomie-stress",
+      "groupe": "heaj",
+      "valeur": "76 %",
+      "pourcentage": 76,
+      "libelle": "des étudiant·es vivant en autonomie déclarent ressentir du stress (59 % ont du mal à trouver le sommeil, 54 % à se concentrer).",
+      "sourceId": "heaj-enquete-2025",
+      "page": "4"
+    },
+    {
+      "id": "heaj-pression",
+      "groupe": "heaj",
+      "prefixe": "Plus de",
+      "valeur": "70 %",
+      "pourcentage": 70,
+      "libelle": "ressentent une pression moyenne ou importante au sujet de leurs résultats.",
+      "sourceId": "heaj-enquete-2025",
+      "page": "7"
+    },
+    {
+      "id": "heaj-gestion-temps",
+      "groupe": "heaj",
+      "valeur": "21 %",
+      "pourcentage": 21,
+      "libelle": "sont en grande difficulté pour gérer leur temps et leur charge de travail ; seule 1 personne sur 10 y parvient de façon optimale.",
+      "sourceId": "heaj-enquete-2025",
+      "page": "10"
+    },
+    {
+      "id": "heaj-sans-soutien",
+      "groupe": "heaj",
+      "valeur": "7 %",
+      "pourcentage": 7,
+      "libelle": "ne reçoivent aucun soutien de leurs proches.",
+      "sourceId": "heaj-enquete-2025",
+      "page": "11"
+    },
+    {
+      "id": "heaj-autonomie-soutien",
+      "groupe": "heaj",
+      "valeur": "1 sur 2",
+      "pourcentage": 50,
+      "libelle": "parmi les étudiant·es vivant en autonomie indique recevoir « pas du tout » ou « un peu » de soutien de ses proches.",
+      "sourceId": "heaj-enquete-2025",
+      "page": "12"
+    },
+    {
+      "id": "be-jeunes-anx-dep",
+      "groupe": "belgique",
+      "valeur": "23,1 %",
+      "pourcentage": 23.1,
+      "libelle": "des jeunes de 15 à 24 ans présentent un trouble anxieux et/ou dépressif, soit près d'un sur quatre.",
+      "sourceId": "sciensano-2025",
+      "page": "4"
+    },
+    {
+      "id": "be-jeunes-anxiete",
+      "groupe": "belgique",
+      "valeur": "16,0 %",
+      "pourcentage": 16,
+      "libelle": "des 15-24 ans présentent un trouble anxieux en 2023-2024.",
+      "avant": "3,5 % en 2008",
+      "sourceId": "sciensano-2025",
+      "page": "42"
+    },
+    {
+      "id": "be-jeunes-depression",
+      "groupe": "belgique",
+      "valeur": "15,1 %",
+      "pourcentage": 15.1,
+      "libelle": "des 15-24 ans présentent des troubles dépressifs en 2023-2024.",
+      "avant": "7,4 % en 2018",
+      "sourceId": "sciensano-2025",
+      "page": "45"
+    },
+    {
+      "id": "be-population",
+      "groupe": "belgique",
+      "valeur": "17,8 %",
+      "pourcentage": 17.8,
+      "libelle": "de la population de 15 ans et plus présente un trouble anxieux, dépressif ou une combinaison des deux.",
+      "avant": "14,4 % en 2018",
+      "sourceId": "sciensano-2025",
+      "page": "4"
+    },
+    {
+      "id": "be-aide-pro",
+      "groupe": "belgique",
+      "valeur": "14,1 %",
+      "pourcentage": 14.1,
+      "libelle": "de la population a eu recours à un·e professionnel·le de la santé pour des difficultés de santé mentale au cours des 12 derniers mois.",
+      "sourceId": "sciensano-2025",
+      "page": "4"
+    }
+  ]
+}

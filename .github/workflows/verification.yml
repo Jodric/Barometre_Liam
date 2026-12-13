@@ -1,0 +1,22 @@
+# À chaque envoi sur GitHub : vérifie que tout contenu renvoie à une source, puis construit le site.
+# Si une source manque, la vérification échoue (croix rouge sur GitHub) et rien n'est à publier.
+name: Vérification des sources
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+      - run: npm ci
+      - run: npm run build

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Les chiffres · Baromètre</title>
+    <meta name="description" content="Stress, sommeil, soutien, santé mentale des jeunes : les chiffres de la HEAJ et de la Belgique, avec leurs sources." />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <!-- @include header -->
+
+    <main id="contenu">
+      <header class="page-head">
+        <div class="container">
+          <p class="label label--rouge">Les chiffres</p>
+          <h1>Ce que disent les enquêtes.</h1>
+          <p class="lead">
+            Les chiffres de notre école, puis ceux de la Belgique. Chacun est repris tel qu'il apparaît dans le rapport
+            d'origine, avec sa page.
+          </p>
+        </div>
+      </header>
+
+      <section class="section" aria-labelledby="titre-heaj">
+        <div class="container">
+          <p class="label">Enquête sur le bien-être étudiant 2024-2025</p>
+          <h2 id="titre-heaj">À la HEAJ</h2>
+          <div class="notice" style="margin-bottom: 3rem">
+            <p data-methode="heaj"></p>
+          </div>
+          <div class="grid grid--3" data-stats-group="heaj"></div>
+        </div>
+      </section>
+
+      <section class="section section--gris" aria-labelledby="titre-be">
+        <div class="container">
+          <p class="label">Enquête de santé 2023-2024 · Sciensano</p>
+          <h2 id="titre-be">En Belgique</h2>
+          <div class="notice" style="margin-bottom: 3rem; background: var(--blanc)">
+            <p data-methode="belgique"></p>
+          </div>
+          <div class="grid grid--3" data-stats-group="belgique"></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titre-lire">
+        <div class="container">
+          <h2 id="titre-lire">Comment lire ces chiffres</h2>
+          <div class="grid grid--2">
+            <p>
+              Les deux enquêtes ne mesurent pas la même chose et ne portent pas sur la même population&nbsp;: l'une
+              interroge des étudiant·es de la HEAJ sur leurs difficultés, l'autre un échantillon de la population belge de
+              15 ans et plus. On ne peut donc pas les comparer directement.
+            </p>
+            <p>
+              Un pourcentage décrit un groupe, pas une personne. Si tu veux savoir où tu en es, le
+              <a href="./barometre.html">baromètre</a> te donne un repère personnel, et un·e professionnel·le peut
+              t'aider à aller plus loin.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- @include footer -->
+    <script type="module" src="/src/js/pages/chiffres.js"></script>
+  </body>
+</html>

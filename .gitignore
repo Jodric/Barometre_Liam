@@ -1,0 +1,18 @@
+# Dépendances et site construit (régénérés par npm install / npm run build)
+node_modules/
+dist/
+
+# Fichiers système et d'éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Réglages locaux et secrets éventuels
+.env
+.env.*
+.claude/
+
+# Les documents sources du projet (enquête interne HEAJ, PDF…) restent hors du dépôt : on les cite, on ne les publie pas.
+*.pdf

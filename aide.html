@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Trouver de l'aide · Baromètre</title>
+    <meta name="description" content="Lignes d'écoute 24 h/24, Service Inclusif de la HEAJ, MADO, Services de Santé Mentale et CEA à Namur." />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <!-- @include header -->
+
+    <main id="contenu">
+      <header class="page-head">
+        <div class="container">
+          <p class="label label--rouge">Trouver de l'aide</p>
+          <h1>À qui en parler.</h1>
+          <p class="lead">
+            Tu n'as pas besoin d'attendre que ça aille très mal pour demander un coup de main. Ces services sont gratuits
+            ou à tarif adapté.
+          </p>
+          <p class="source">Source&nbsp;: <a data-source="livret-esi">Livret ESI, ARCHIVE // LIAM, p. 8</a></p>
+        </div>
+      </header>
+
+      <section class="section section--noir" aria-labelledby="titre-urgence">
+        <div class="container">
+          <h2 id="titre-urgence" data-group-title="urgence"></h2>
+          <p class="lead muted" data-group-intro="urgence"></p>
+          <div class="grid grid--3" style="margin-top: 2rem" data-contacts-group="urgence"></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titre-heaj">
+        <div class="container">
+          <h2 id="titre-heaj" data-group-title="heaj"></h2>
+          <p class="lead" data-group-intro="heaj"></p>
+          <div class="grid grid--3" style="margin-top: 2rem" data-contacts-group="heaj"></div>
+        </div>
+      </section>
+
+      <section class="section section--gris" aria-labelledby="titre-namur">
+        <div class="container">
+          <h2 id="titre-namur" data-group-title="namur"></h2>
+          <p class="lead" data-group-intro="namur"></p>
+          <div class="grid grid--3" style="margin-top: 2rem" data-contacts-group="namur"></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titre-belgique">
+        <div class="container">
+          <h2 id="titre-belgique" data-group-title="belgique"></h2>
+          <p class="lead" data-group-intro="belgique"></p>
+          <div class="grid grid--3" style="margin-top: 2rem" data-contacts-group="belgique"></div>
+          <div class="notice" style="margin-top: 3rem">
+            <p>
+              Les coordonnées et horaires sont repris de notre livret et de notre répertoire. Ils peuvent changer&nbsp;:
+              vérifie-les sur le site du service avant de te déplacer.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- @include footer -->
+    <script type="module" src="/src/js/pages/aide.js"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "barometre-archive-liam",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Média 3 du TFE ARCHIVE // LIAM : plateforme de prévention et baromètre d'auto-évaluation anonyme",
+  "scripts": {
+    "dev": "vite",
+    "check": "node scripts/check-sources.js",
+    "build": "node scripts/check-sources.js && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}

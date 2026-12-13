@@ -1,0 +1,186 @@
+{
+  "_info": "Contacts d'aide, repris du livret ESI et du répertoire du projet. À revérifier avant chaque mise en ligne : numéros, horaires et adresses changent.",
+  "groupes": {
+    "urgence": {
+      "titre": "Tout de suite, jour et nuit",
+      "intro": "Lignes gratuites et anonymes, accessibles 24 h/24. En cas de danger immédiat, appelle le 112."
+    },
+    "heaj": {
+      "titre": "À la HEAJ",
+      "intro": "Pour alléger la pression des études, aménager ton parcours ou signaler une situation difficile."
+    },
+    "namur": {
+      "titre": "À Namur",
+      "intro": "Des lieux neutres, en dehors de l'école, gratuits ou à tarif adapté."
+    },
+    "belgique": {
+      "titre": "Ailleurs en Belgique",
+      "intro": "Pour trouver un·e psychologue ou un service près de chez toi."
+    }
+  },
+  "contacts": [
+    {
+      "id": "prevention-suicide",
+      "groupe": "urgence",
+      "nom": "Centre de Prévention du Suicide",
+      "tag": "24 h/24 · gratuit",
+      "description": "Écoute en cas de crise suicidaire, pour toi ou pour un·e proche. Ligne francophone, avec chat en ligne.",
+      "telephone": "0800 32 123",
+      "site": "https://www.preventionsuicide.be",
+      "sourceIds": ["repertoire-contacts", "livret-esi"]
+    },
+    {
+      "id": "tele-accueil",
+      "groupe": "urgence",
+      "nom": "Télé-Accueil",
+      "tag": "24 h/24 · gratuit",
+      "description": "Écoute générale pour toute détresse morale, par téléphone ou par chat.",
+      "telephone": "107",
+      "site": "https://www.tele-accueil.be",
+      "sourceIds": ["repertoire-contacts", "livret-esi"]
+    },
+    {
+      "id": "urgences-112",
+      "groupe": "urgence",
+      "nom": "Urgences",
+      "tag": "Danger immédiat",
+      "description": "Urgences médicales et pompiers. Application 112 BE ou SMS au 112 pour les personnes sourdes ou malentendantes.",
+      "telephone": "112",
+      "sourceIds": ["repertoire-contacts", "livret-esi"]
+    },
+    {
+      "id": "cpvs-namur",
+      "groupe": "urgence",
+      "nom": "CPVS Namur",
+      "tag": "24 h/24",
+      "description": "Centre de prise en charge des violences sexuelles.",
+      "telephone": "081 72 62 62",
+      "adresse": "Avenue Albert 1er 143, Namur",
+      "sourceIds": ["livret-esi"]
+    },
+    {
+      "id": "zelfmoordlijn",
+      "groupe": "urgence",
+      "nom": "Zelfmoordlijn 1813",
+      "tag": "NL · 24 h/24",
+      "description": "Ligne de prévention du suicide en néerlandais.",
+      "telephone": "1813",
+      "site": "https://www.zelfmoord1813.be",
+      "sourceIds": ["repertoire-contacts"]
+    },
+    {
+      "id": "chs",
+      "groupe": "urgence",
+      "nom": "Community Help Service",
+      "tag": "EN · 24 h/24",
+      "description": "Ligne d'écoute en anglais.",
+      "telephone": "02 648 40 14",
+      "site": "https://www.chsbelgium.org",
+      "sourceIds": ["repertoire-contacts"]
+    },
+    {
+      "id": "esi",
+      "groupe": "heaj",
+      "nom": "Service Inclusif (ESI)",
+      "tag": "HEAJ",
+      "description": "Aménagements raisonnables (examens, étalement du programme…), élève accompagnateur, confidentialité : les enseignant·es ne reçoivent que la liste des aménagements validés. Un premier échange est possible sans aucun papier.",
+      "email": "ens.inclusif@heaj.be",
+      "horaires": "Permanences les lundis et mardis de 9 h à 16 h",
+      "site": "https://www.heaj.be/fr/services-et-projets/esi/",
+      "lien": { "texte": "Demande officielle : my.heaj.be/ash", "url": "https://my.heaj.be/ash" },
+      "sourceIds": ["livret-esi"]
+    },
+    {
+      "id": "ecoute-heaj",
+      "groupe": "heaj",
+      "nom": "Cellule d'écoute étudiante",
+      "tag": "HEAJ",
+      "description": "Harcèlement et discriminations.",
+      "email": "ecoute-e@heaj.be",
+      "sourceIds": ["livret-esi"]
+    },
+    {
+      "id": "services-heaj",
+      "groupe": "heaj",
+      "nom": "Aides sociales, psy et financières",
+      "tag": "HEAJ",
+      "description": "L'ensemble des services de la Haute École.",
+      "site": "https://www.heaj.be/fr/services-et-projets/",
+      "sourceIds": ["livret-esi"]
+    },
+    {
+      "id": "mado",
+      "groupe": "namur",
+      "nom": "Maison de l'Adolescent (MADO)",
+      "tag": "11 à 22 ans · gratuit",
+      "description": "Écoute confidentielle et première analyse de ce que tu traverses. Tu peux venir seul·e ou accompagné·e.",
+      "telephone": "081 77 64 83",
+      "telephone2": "0471 77 95 34",
+      "email": "mado@province.namur.be",
+      "adresse": "Boulevard Ernest Mélot 14, 5000 Namur",
+      "horaires": "Lun 9 h-19 h · mar-jeu 9 h-18 h · ven 9 h-17 h · sam 10 h-14 h",
+      "sourceIds": ["livret-esi"]
+    },
+    {
+      "id": "ssm-astrid",
+      "groupe": "namur",
+      "nom": "Service de Santé Mentale Astrid",
+      "tag": "Tarif adapté",
+      "description": "Équipe pluridisciplinaire (psychologues, assistant·es sociaux, médecins).",
+      "telephone": "081 77 67 13",
+      "email": "ssm.namur.astrid@province.namur.be",
+      "adresse": "Rue Martine Bourtonbourt 2, 5000 Namur",
+      "sourceIds": ["livret-esi"]
+    },
+    {
+      "id": "ssm-balances",
+      "groupe": "namur",
+      "nom": "Service de Santé Mentale Balances",
+      "tag": "Tarif adapté",
+      "description": "Équipe pluridisciplinaire (psychologues, assistant·es sociaux, médecins).",
+      "telephone": "081 77 67 12",
+      "email": "ssm.namur.balances@province.namur.be",
+      "adresse": "Rue Château des Balances 3B, 5000 Namur",
+      "sourceIds": ["livret-esi"]
+    },
+    {
+      "id": "cea",
+      "groupe": "namur",
+      "nom": "Cellule d'Écoute et d'Accompagnement (CEA)",
+      "tag": "Pôle académique · gratuit",
+      "description": "Harcèlement, violences, discriminations : écoute, droits et orientation pour tous les étudiant·es du supérieur à Namur. Rien ne remonte à l'école sans ton accord.",
+      "telephone": "0498 65 57 72",
+      "email": "cea@poledenamur.be",
+      "adresse": "Rue Godefroid 5/7, 5000 Namur",
+      "horaires": "Lun-mar 9 h-16 h 30 · mer 9 h-12 h",
+      "sourceIds": ["livret-esi"]
+    },
+    {
+      "id": "psynam",
+      "groupe": "namur",
+      "nom": "Psynam",
+      "tag": "Séances remboursées",
+      "description": "Annuaire des psychologues conventionné·es à Namur.",
+      "site": "https://www.psynam.be",
+      "sourceIds": ["livret-esi"]
+    },
+    {
+      "id": "parlons-en",
+      "groupe": "belgique",
+      "nom": "Parlons-en (INAMI)",
+      "tag": "Portail officiel",
+      "description": "Moteur de recherche national des psychologues conventionné·es de première ligne. D'après notre répertoire : gratuit pour les moins de 24 ans.",
+      "site": "https://www.parlonsen.be",
+      "sourceIds": ["repertoire-contacts"]
+    },
+    {
+      "id": "trouver-un-soutien",
+      "groupe": "belgique",
+      "nom": "Trouver du soutien (AVIQ)",
+      "tag": "Wallonie",
+      "description": "Portail wallon des lignes d'écoute, groupes de parole et services d'aide de proximité.",
+      "site": "https://www.trouverunsoutien.be",
+      "sourceIds": ["repertoire-contacts"]
+    }
+  ]
+}

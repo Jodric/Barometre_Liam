@@ -1,0 +1,93 @@
+{
+  "_info": "Contenu du baromètre. Les consignes, énoncés et réponses sont repris mot pour mot des versions françaises publiées (voir sourceIds) : ne pas les reformuler, sinon le questionnaire n'est plus celui qui a été validé. Le vouvoiement des consignes est celui des versions d'origine.",
+  "echelles": [
+    {
+      "id": "bien-etre",
+      "titre": "Ton bien-être",
+      "nom": "Indice de bien-être de l'OMS (WHO-5)",
+      "sourceIds": ["who5-fr-1999", "oms-who5-2024", "inspq-who5"],
+      "consigne": "Veuillez indiquer, pour chacune des cinq affirmations, laquelle se rapproche le plus de ce que vous avez ressenti au cours des deux dernières semaines.",
+      "consigneSourceId": "who5-fr-1999",
+      "options": [
+        { "label": "Tout le temps", "valeur": 5 },
+        { "label": "La plupart du temps", "valeur": 4 },
+        { "label": "Plus de la moitié du temps", "valeur": 3 },
+        { "label": "Moins de la moitié du temps", "valeur": 2 },
+        { "label": "De temps en temps", "valeur": 1 },
+        { "label": "Jamais", "valeur": 0 }
+      ],
+      "questions": [
+        { "id": "who5-1", "texte": "Je me suis senti(e) bien et de bonne humeur" },
+        { "id": "who5-2", "texte": "Je me suis senti(e) calme et tranquille" },
+        { "id": "who5-3", "texte": "Je me suis senti(e) plein(e) d'énergie et vigoureux(se)" },
+        { "id": "who5-4", "texte": "Je me suis réveillé(e) en me sentant frais(che) et dispos(e)" },
+        { "id": "who5-5", "texte": "Ma vie quotidienne a été remplie de choses intéressantes" }
+      ],
+      "score": { "multiplicateur": 4, "min": 0, "max": 100, "unite": "sur 100", "sourceId": "oms-who5-2024" },
+      "bornes": { "min": "0 · bien-être le plus bas", "max": "100 · bien-être le plus haut", "sourceId": "oms-who5-2024" },
+      "reperes": [
+        { "valeur": 50, "court": "50", "texte": "seuil de l'OMS", "sourceId": "oms-who5-2024" },
+        { "valeur": 70, "court": "≈ 70", "texte": "score moyen en population", "sourceId": "inspq-who5" }
+      ],
+      "interpretations": [
+        {
+          "min": 0,
+          "max": 49,
+          "titre": "Ton bien-être semble bas ces deux dernières semaines.",
+          "texte": "Ton score est inférieur à 50 sur 100. Selon l'Organisation mondiale de la Santé, un score sous ce seuil signale un bien-être faible et invite à faire le point avec un·e professionnel·le. Ce n'est pas un diagnostic : c'est un signal pour ne pas rester seul·e avec ça.",
+          "sourceId": "oms-who5-2024",
+          "page": "2",
+          "contacts": ["esi", "mado", "ssm-astrid", "tele-accueil"]
+        },
+        {
+          "min": 50,
+          "max": 100,
+          "titre": "Ton score ne se situe pas sous le seuil d'alerte.",
+          "texte": "Ton score est de 50 ou plus sur 100 : il n'est pas sous le seuil que l'Organisation mondiale de la Santé utilise pour signaler un bien-être faible. Si quelque chose te pèse malgré tout, tu peux en parler.",
+          "sourceId": "oms-who5-2024",
+          "page": "2",
+          "contacts": ["esi", "ecoute-heaj", "mado"]
+        }
+      ]
+    },
+    {
+      "id": "solitude",
+      "titre": "Ton sentiment de solitude",
+      "nom": "Échelle de solitude à trois énoncés (Hughes et al., 2004)",
+      "sourceIds": ["isq-questionnaire-2025", "hughes-2004", "isq-solitude-2026"],
+      "consigne": "Au cours des deux dernières semaines, à quelle fréquence avez-vous éprouvé les sentiments suivants?",
+      "consigneSourceId": "isq-questionnaire-2025",
+      "options": [
+        { "label": "Presque jamais", "valeur": 1 },
+        { "label": "Parfois", "valeur": 2 },
+        { "label": "Souvent", "valeur": 3 }
+      ],
+      "questions": [
+        { "id": "sol-1", "texte": "Avoir l'impression de manquer de compagnie?" },
+        { "id": "sol-2", "texte": "Se sentir laissé[e] de côté (exclu[e])?" },
+        { "id": "sol-3", "texte": "Se sentir isolé[e] des autres?" }
+      ],
+      "score": { "multiplicateur": 1, "min": 3, "max": 9, "unite": "sur 9", "sourceId": "isq-solitude-2026" },
+      "bornes": { "min": "3 · solitude la plus faible", "max": "9 · solitude la plus élevée", "sourceId": "isq-solitude-2026" },
+      "reperes": [],
+      "interpretations": [
+        {
+          "min": 3,
+          "max": 9,
+          "titre": "Plus le score est élevé, plus le sentiment de solitude est fort.",
+          "texte": "Les sources utilisées ici ne fixent pas de seuil pour cette échelle : ton score est un point de repère pour toi, pas un verdict. Regarde surtout les énoncés auxquels tu as répondu « Souvent ».",
+          "sourceId": "isq-solitude-2026",
+          "contacts": []
+        }
+      ],
+      "signal": {
+        "valeur": 3,
+        "titre": "Tu as répondu « Souvent » à au moins un énoncé.",
+        "texte": "Tu n'as pas besoin d'attendre que ça aille très mal pour avoir le droit de demander un coup de main. Tu peux en parler à un·e proche, ou à l'un de ces services.",
+        "sourceId": "livret-esi",
+        "page": "8",
+        "contacts": ["esi", "mado", "cea", "tele-accueil"]
+      }
+    }
+  ]
+}

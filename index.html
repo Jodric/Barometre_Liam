@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Baromètre · Isolement &amp; bien-être étudiant</title>
+    <meta
+      name="description"
+      content="Un baromètre anonyme en 8 questions pour faire le point sur ton bien-être et ton sentiment de solitude, des chiffres sourcés et des contacts d'aide à Namur et en Belgique."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <!-- @include header -->
+
+    <main id="contenu">
+      <section class="hero">
+        <div class="container">
+          <p class="label label--rouge">Plateforme de prévention · anonyme</p>
+          <h1>Comment tu vas, <em>vraiment</em>, ces deux dernières semaines&nbsp;?</h1>
+          <p class="lead">
+            Un baromètre en 8 questions pour faire le point sur ton bien-être et ton sentiment de solitude. Il repose sur
+            deux questionnaires publiés et utilisés dans des enquêtes de santé publique.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn--rouge" href="./barometre.html">Faire le baromètre</a>
+            <a class="btn btn--contour" href="./aide.html">J'ai besoin d'aide maintenant</a>
+          </div>
+          <ul class="promises">
+            <li><strong>Anonyme</strong>Tes réponses restent dans ton navigateur. Rien n'est envoyé ni enregistré.</li>
+            <li><strong>Sourcé</strong>Chaque question, chaque chiffre et chaque conseil renvoie à sa source.</li>
+            <li><strong>Pas un diagnostic</strong>Un point de repère pour toi, et des personnes à qui en parler.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section--gris" aria-labelledby="titre-chiffres">
+        <div class="container">
+          <p class="label">Les chiffres</p>
+          <h2 id="titre-chiffres">Si tu te sens à bout, tu n'es pas le ou la seule.</h2>
+          <div class="grid grid--3" style="margin-top: 2.5rem" data-stats="heaj-stress,heaj-autonomie-soutien,be-jeunes-anx-dep"></div>
+          <p style="margin-top: 2.5rem"><a class="arrow-link" href="./chiffres.html">Voir tous les chiffres</a></p>
+        </div>
+      </section>
+
+      <section class="section section--rouge" aria-labelledby="titre-aide">
+        <div class="container">
+          <div class="grid grid--2" style="align-items: end">
+            <div>
+              <p class="label">Trouver de l'aide</p>
+              <h2 id="titre-aide">Parler à quelqu'un, c'est possible. Souvent gratuitement.</h2>
+              <p class="lead">
+                À la HEAJ, le Service Inclusif peut alléger la pression de tes études. À Namur, la MADO et les Services
+                de Santé Mentale t'écoutent gratuitement ou à tarif adapté.
+              </p>
+              <p class="source">Source&nbsp;: <a data-source="livret-esi">Livret ESI, ARCHIVE // LIAM</a></p>
+            </div>
+            <div class="btn-row" style="margin-top: 0">
+              <a class="btn btn--blanc" href="./aide.html">Voir les contacts</a>
+              <a class="btn btn--blanc" href="tel:080032123">Appeler le 0800 32 123</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="titre-comprendre">
+        <div class="container">
+          <p class="label">Comprendre</p>
+          <h2 id="titre-comprendre">Ce que l'isolement fait au corps et à la tête.</h2>
+          <div class="grid grid--3" style="margin-top: 2.5rem">
+            <a class="card card--ombre" href="./comprendre.html#alerte" style="text-decoration: none">
+              <span class="repere__num">01</span>
+              <h3 style="margin-top: 1rem">L'isolement met le cerveau en alerte</h3>
+              <p class="muted">Pourquoi le dehors peut sembler hostile.</p>
+            </a>
+            <a class="card card--ombre" href="./comprendre.html#evitement" style="text-decoration: none">
+              <span class="repere__num">02</span>
+              <h3 style="margin-top: 1rem">Le piège de l'évitement</h3>
+              <p class="muted">Pourquoi fuir soulage sur le moment, et enferme ensuite.</p>
+            </a>
+            <a class="card card--ombre" href="./comprendre.html#micro-pas" style="text-decoration: none">
+              <span class="repere__num">03</span>
+              <h3 style="margin-top: 1rem">Agir avant d'avoir envie</h3>
+              <p class="muted">Des micro-pas pour remettre la machine en route.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- @include footer -->
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>
