@@ -32,7 +32,7 @@ function htmlPartials() {
 
 export default defineConfig({
   // Chemins relatifs : le site fonctionne dans n'importe quel dossier du serveur,
-  // ici https://jodrickmounga.be/projets/barometre_liam/ (voir deploy/ et le README).
+  // ici https://jodrickmounga.be/projets/barometre_liam/ (voir le README).
   base: './',
   plugins: [htmlPartials()],
   build: {

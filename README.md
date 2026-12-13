@@ -44,7 +44,7 @@ src/data/            tout le contenu chiffré ou cité, en JSON
 src/js/              affichage des données et moteur du baromètre
 src/styles/main.css  direction artistique (Outfit, noir / blanc / rouge)
 scripts/             vérification des sources
-deploy/              configuration nginx pour jodrickmounga.be
+public/              fichiers copiés tels quels (favicon, .htaccess)
 ```
 
 ## Modifier le contenu
@@ -61,7 +61,11 @@ Après une modification, lancer `npm run check`.
 
 ## Publication sur jodrickmounga.be
 
-Le site est servi par le nginx de jodrickmounga.be, à côté du portfolio Next.js.
+Le site est hébergé avec Plesk, comme les autres projets de `jodrickmounga.be/projets/` : Apache sert le dossier `httpdocs/projets/barometre_liam/`.
+
+**Une seule fois** : sur ce domaine, le portfolio Next.js reçoit toutes les adresses, sauf une liste de dossiers de `/projets/` laissés à Apache. Cette liste se trouve dans Plesk, **Websites & Domains → jodrickmounga.be → Hosting & DNS → Apache & nginx → Additional nginx directives**. `barometre_liam` doit y figurer, sinon le portfolio répond « 404 » à la place du baromètre.
+
+Ensuite, à chaque mise à jour :
 
 1. Construire le site :
 
@@ -69,24 +73,19 @@ Le site est servi par le nginx de jodrickmounga.be, à côté du portfolio Next.
    npm run build
    ```
 
-2. Copier le contenu de `dist/` sur le serveur, dans `/var/www/barometre_liam/` (ou un autre dossier, à reporter dans la configuration nginx). Depuis PowerShell, en remplaçant `utilisateur@serveur` :
+2. Compresser le **contenu** de `dist/` : ouvrir `dist/`, tout sélectionner (Ctrl+A), clic droit, « Compresser dans un fichier ZIP ». `index.html` doit être à la racine du zip, pas dans un sous-dossier `dist/`.
 
-   ```powershell
-   ssh utilisateur@serveur "rm -rf /var/www/barometre_liam"
-   scp -r .\dist utilisateur@serveur:/var/www/barometre_liam
-   ```
+3. Dans Plesk, **Files**, ouvrir `httpdocs/projets/barometre_liam/` :
+   - pour une mise à jour, supprimer d'abord l'ancien contenu du dossier ;
+   - envoyer le zip (bouton +, « Upload File ») ;
+   - cliquer sur le zip, puis « Extract Files » ;
+   - supprimer le zip.
 
-   La première commande efface l'ancienne version, pour ne pas garder d'anciens fichiers. Un client SFTP (WinSCP, FileZilla) fait aussi l'affaire : copier ce qu'il y a **dans** `dist/`, pas le dossier lui-même.
+4. Vérifier <https://jodrickmounga.be/projets/barometre_liam/>.
 
-3. Une seule fois : coller le contenu de `deploy/nginx-barometre_liam.conf` dans le bloc `server` de jodrickmounga.be, **au-dessus** de la `location /` du portfolio, puis :
+Si l'adresse affiche la page 404 du portfolio : soit `barometre_liam` manque dans la liste des directives nginx, soit `index.html` n'est pas directement dans `barometre_liam/`. Si elle affiche une erreur 500, c'est le fichier `.htaccess` (en-têtes de sécurité) qu'Apache refuse : le supprimer du dossier, le site fonctionne sans.
 
-   ```sh
-   sudo nginx -t && sudo systemctl reload nginx
-   ```
-
-   Sans ce bloc, l'adresse est traitée par Next.js : il retire la barre finale des adresses (ce qui casse les liens relatifs du site) et sa politique de sécurité bloquerait les scripts du baromètre.
-
-Les liens du site sont relatifs : il fonctionne dans n'importe quel dossier, à condition que l'adresse se termine par `/`. Le bloc nginx ajoute cette barre si elle manque.
+Les liens du site sont relatifs : il fonctionne dans n'importe quel dossier, à condition que l'adresse se termine par `/` (Apache ajoute cette barre tout seul).
 
 ## Licences des éléments repris
 
