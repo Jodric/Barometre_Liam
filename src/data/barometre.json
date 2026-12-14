@@ -64,8 +64,8 @@
       ],
       "questions": [
         { "id": "sol-1", "texte": "Avoir l'impression de manquer de compagnie?" },
-        { "id": "sol-2", "texte": "Se sentir laissé[e] de côté (exclu[e])?" },
-        { "id": "sol-3", "texte": "Se sentir isolé[e] des autres?" }
+        { "id": "sol-2", "texte": "Se sentir laissé(e) de côté (exclu(e))?" },
+        { "id": "sol-3", "texte": "Se sentir isolé(e) des autres?" }
       ],
       "score": { "multiplicateur": 1, "min": 3, "max": 9, "unite": "sur 9", "sourceId": "isq-solitude-2026" },
       "bornes": { "min": "3 · solitude la plus faible", "max": "9 · solitude la plus élevée", "sourceId": "isq-solitude-2026" },

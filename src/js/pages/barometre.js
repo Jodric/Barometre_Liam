@@ -192,8 +192,8 @@ function renderResult() {
       <p class="label">Ton résultat</p>
       <h1 class="visually-hidden">Ton résultat</h1>
       <p class="lead" tabindex="-1" id="res-intro">
-        Voici où tu te situes, d'après tes réponses sur les deux dernières semaines. Ce résultat n'est enregistré nulle part&nbsp;:
-        si tu fermes la page, il disparaît.
+        Voici où tu te situes, d'après tes réponses sur les deux dernières semaines. Ce résultat n'est enregistré nulle part,
+        si tu fermes la page il disparaît.
       </p>
     </div>
     <div style="margin-top:2.5rem">${data.echelles.map(renderEchelleResult).join('')}</div>
